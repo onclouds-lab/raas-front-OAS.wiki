@@ -1,0 +1,1 @@
+一貫性のあるexampleデータはexample objectにする
