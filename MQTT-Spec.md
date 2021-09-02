@@ -1,10 +1,22 @@
 # topic
 
-## Position
+## rawRobot/Position/[robot_id]
 
-...
+### Sample
+```
+{
+      "data": {
+          "x": "12" ,
+          "y": "34" ,
+          "Timestamp_nsec":  "219803131",
+          "Timestamp": "1596081747" 
+      },
+      "epoctime": 1596081747224
+}
+```
 
-## task
+## rawRobot/task/[robot_id]
+
 name の内容
 ```
 enum STATUS {
